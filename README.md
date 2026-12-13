@@ -1,78 +1,42 @@
-#Hi, I'm Usman Alhassan 👋
+# Hi, I'm Usman Alhassan 👋
 
-AWS Certified Machine Learning Engineer | AI & Machine Learning Enthusiast
+**Aspiring AI/ML engineer** based in Abuja, Nigeria. I build anomaly detection and forecasting projects and write up what works and what doesn't.
 
-I'm an aspiring Machine Learning Engineer passionate about developing intelligent solutions to real-world problems through Artificial Intelligence, Machine Learning, and Cloud Computing.
+I hold the **AWS Certified Machine Learning Engineer – Associate** certification.
 
-I hold the AWS Certified Machine Learning Engineer – Associate (MLA-C02) certification and have completed practical AI/ML training through the NCDMB Digitalization Initiative.
-
-My background in Physics, combined with my interest in technology and problem-solving, drives my ambition to build impactful machine learning solutions.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Usman_Alhassan-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/usman-alhassan-157256344)
 
 ---
 
-🚀 About Me
+## Featured project
 
-- 🎓 BSc Physics, Usmanu Danfodiyo University, Sokoto.
-- ☁️ AWS Certified Machine Learning Engineer – Associate.
-- 🤖 AI & Machine Learning practitioner.
-- 🛢️ Interested in AI/ML applications in the Oil & Gas industry.
-- 📊 Interested in predictive analytics, anomaly detection and intelligent automation.
-- 🌱 Continuously developing my Python, Machine Learning and AWS skills.
-- 🎯 Open to Machine Learning Engineering internships and collaboration opportunities.
+### [SiteLedger](https://github.com/AbuSalmaTech/siteledger)
+Anomaly detection and consumption forecasting for generator fuel across multiple sites. I was **ML Lead** on a team of five and wrote the machine learning code. The project uses a **synthetic** dataset.
 
----
-
-🛠️ Technical Interests
-
-- Python Programming
-- Machine Learning
-- Artificial Intelligence
-- Data Science
-- Predictive Analytics
-- Anomaly Detection
-- AWS Cloud Technologies
-- Data Analysis and Visualization
+- Isolation Forest anomaly detector: recall **0.943** on spike episodes with a **3.8x smaller review queue** than a monthly threshold
+- Gradient-boosting forecaster: about **20%** lower error than a seasonal-naive baseline at 1-day and 7-day horizons
+- Write-up includes limitations, inferred labels, and a stretch task documented as not viable
 
 ---
 
-💻 Featured Projects
+## Skills
 
-1. SiteLedger — AI-Powered Fuel Monitoring
-
-An AI/ML project focused on identifying abnormal fuel consumption patterns, detecting potential fuel theft and forecasting fuel requirements.
-
-Project status: Documentation and code repository coming soon.
-
-2. More Machine Learning Projects
-
-Additional practical machine learning projects will be added as I continue developing and expanding my portfolio.
+- **Languages and libraries:** Python, pandas, NumPy, scikit-learn, Matplotlib
+- **Machine learning:** anomaly detection, time series forecasting, feature engineering, leakage checks, baseline comparison
+- **Cloud:** AWS Machine Learning (certified)
+- **Workflow:** Git and GitHub
 
 ---
 
-🏆 Certifications & Professional Development
+## Certifications
 
-- AWS Certified Machine Learning Engineer – Associate (MLA-C02).
-- Machine Learning and Artificial Intelligence Training.
-- Certified Associate in Project Management (CAPM).
-
----
-
-🎯 My Career Goal
-
-My goal is to become a highly skilled Machine Learning Engineer, developing practical AI solutions that address real-world challenges, particularly in the energy, oil and gas, and industrial sectors.
-
-I'm interested in opportunities where I can contribute, learn from experienced engineers and grow through practical experience.
+| Certification | Issuer | Verify |
+|---|---|---|
+| AWS Certified Machine Learning Engineer – Associate | Amazon Web Services | [Credly](https://www.credly.com/badges/065bf458-b6c3-447c-acf4-6dc36cf657ee/public_url) |
+| Chatbot Building Essentials with IBM watsonx Assistant (V2) | Coursera / IBM | [Credly](https://www.credly.com/badges/c15ba6fd-9d8e-459b-8e1a-2a3ae74a9ab9/public_url) |
 
 ---
 
-🤝 Let's Connect
+## Get in touch
 
-I'm open to professional networking, collaboration, mentorship and internship opportunities.
-
-GitHub: https://github.com/AbuSalmaTech
-
-LinkedIn: Coming soon.
-
----
-
-⭐ Building intelligent solutions, one project at a time. AbuSalmaTech-
+Open to AI/ML internships and collaboration. Reach me on [LinkedIn](https://www.linkedin.com/in/usman-alhassan-157256344).
